@@ -47,4 +47,3 @@ printf("%d:%d\n", arr[i].id, arr[i].score);
  
 return 0;
 }
-コンテキスト メニューあり
